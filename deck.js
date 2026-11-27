@@ -7,13 +7,13 @@
     '<img class="lg lg-spacex" src="logos/spacex.png" alt="SpaceX">'+
     '<img class="lg lg-grok" src="logos/grokbot-face.png" alt="Grok Bot">'+
     (foot?'<img class="lg lg-cdl-i" src="logos/casa-de-ley-icon.png" alt="Casa de Ley">':'<img class="lg lg-cdl" src="logos/casa-de-ley-h.png" alt="Casa de Ley">')+
-    '<img class="lg lg-sin" src="logos/sinergia.png" alt="Academia Sinergia">'+
+    '<span class="lg sin-lock"><img class="lg-sin" src="logos/sinergia.png" alt=""><span class="sin-word">Sinergia</span></span>'+
     '</span>';}
   var LOGOS='<span class="logos">'+
     '<img class="lg lg-spacex" src="logos/spacex.png" alt="SpaceX">'+
     '<img class="lg lg-grok" src="logos/grokbot-face.png" alt="Grok Bot">'+
     '<img class="lg lg-cdl" src="logos/casa-de-ley-h.png" alt="Casa de Ley">'+
-    '<img class="lg lg-sin" src="logos/sinergia.png" alt="Academia Sinergia">'+
+    '<span class="lg sin-lock"><img class="lg-sin" src="logos/sinergia.png" alt=""><span class="sin-word">Sinergia</span></span>'+
     '</span>';
   [].forEach.call(document.querySelectorAll('[data-logos]'),function(el){el.innerHTML=logos(false)});
   slides.forEach(function(s,i){

@@ -7,3 +7,11 @@
   - casa-de-ley-lockup.png — full stacked lockup, used large on the Gracias slide (33).
   - casa-de-ley-icon.png — temple+book symbol only (no letters), cropped from the trim file; used in the footer of every slide except the portada.
   - Portada top row keeps casa-de-ley-h.png (icon + CASA DE LEY).
+
+# r2 (27 nov 2026)
+- Sinergia lockup = sinergia.png (S mark) + the word "Sinergia" set live in Helvetica (fallback Helvetica Neue / Arial).
+- assets/oficial/*: images from Adonay's Drive deck "Grok Bot Comunidad (ES) v3" (local copy /workspace/grokbot-abogados/drive/Copia_Grok_Bot_Comunidad_ES_v3.pptx): slide 5 UI illustrations (red panel keyed to alpha → ui-*.png), slide 7 card images (pq-*.png; pq-termina and pq-plantillas cropped), tinted with CSS to the deck's amber.
+- assets/clientes/*: white mono client logos from /workspace/slides/unesr-dict-2026/assets/logos-clientes/ (see its SOURCES.md); Valmy excluded.
+- assets/people/adonay.png: crop of /workspace/sinfondo/adonay-sin-fondo-2500.png.
+- assets/white_droplet_bot_v2.gif: the original white droplet GIF lost its eyes after frame 1 (eye holes + no frame disposal). Rebuilt from yellow_1.gif's frames recolored white (same character/motion, disposal 2), so the eyes stay visible.
+- assets/qr-grokbot.svg/.png: tools/qr.py (EC L, quiet zone 4), decoded OK with OpenCV.

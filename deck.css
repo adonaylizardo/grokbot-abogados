@@ -456,3 +456,88 @@ b,strong{color:var(--t1);font-weight:500}
 .phone{height:770px}
 .rows.c .rw{padding:15px 0}.rows.c .t{font-size:30px}.rows.c .d{font-size:23px;margin-top:4px}
 .portrait .bigcard{flex:none}
+
+/* ===== r2 (27 nov) ===== */
+/* Sinergia lockup: S mark + word in Helvetica */
+.sin-lock{display:inline-flex!important;align-items:center;gap:.32em;line-height:1}
+.sin-word{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;color:#fff;letter-spacing:-.01em;white-space:nowrap}
+.foot .sin-word{font-size:22px}.cover-logos .sin-word{font-size:28px}
+.portrait .foot .sin-word{font-size:26px}.portrait .cover-logos .sin-word{font-size:32px}
+/* cover: bigger mockup (names removed) */
+.cover .win{width:1440px;height:470px;bottom:-70px}
+.cover .win .item{padding:12px 14px}
+/* agenda simple */
+.agenda.simple{padding:14px 56px}
+.ag .agenda.simple .r{grid-template-columns:110px 1fr;padding:30px 0}
+.agenda.simple .tm{font-family:var(--mono);font-size:28px;color:var(--t4)}
+.agenda.simple .ti{font-size:50px}
+.agenda.simple .r.brk .tm{color:var(--acc)}
+.portrait .agenda.simple .r{grid-template-columns:90px 1fr;gap:20px}
+.portrait .agenda.simple .ti{font-size:46px}
+/* presenters */
+.person2 .photo{border:0;background:#262626;object-fit:cover;display:block}
+.person2 .role{font-size:30px}
+.person2 .role2{font-size:26px;color:var(--t3);margin-top:8px}
+.person2 .clients{display:flex;flex-wrap:wrap;align-items:center;gap:22px 38px;margin-top:auto;padding-top:26px;border-top:1.5px solid var(--line)}
+.person2 .cl{height:calc(28px * var(--h,1));width:auto;opacity:.72}
+.person2{gap:26px}
+.portrait .person2 .clients{gap:20px 32px}
+/* mosaic 3x2 (problem / why) */
+.mosaic .body{padding-top:90px}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:26px;flex:1;min-height:0}
+.mt-cell{padding:10px 10px 0 0}
+.mt-cell h2{font-size:76px}
+.mt-cell .lead{font-size:30px;margin-top:22px}
+.mc{background:var(--card);border:1.5px solid var(--line);border-radius:30px;padding:24px 26px 26px;display:flex;flex-direction:column;min-height:0;min-width:0}
+.mh{display:flex;align-items:center;gap:14px}
+.mh h3{font-size:34px;color:var(--t1);font-weight:500;letter-spacing:-.01em;line-height:1.1}
+.mh .x{width:36px;height:36px;flex:none;fill:none;stroke:#f87171;stroke-width:1.8;stroke-linecap:round}
+.mc .md{font-size:23px;color:var(--t3);line-height:1.3;margin-top:6px}
+.pn{flex:1;min-height:0;margin-top:18px;border-radius:20px;background:var(--acc);overflow:hidden;position:relative}
+.pn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.prob .pn img{object-fit:contain;transform:scale(1.12)}
+.prob .pn.tl img{transform:scale(1.18) translate(5%,4%)}
+.why .pn{background:linear-gradient(160deg,#ffe2b0,#ffd085 55%,#e8b35f);isolation:isolate}
+.why .pn img{mix-blend-mode:luminosity}
+.portrait .mgrid{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-auto-rows:1fr}
+.portrait .mt-cell{grid-column:1/-1;padding:0 0 10px}
+.portrait .mt-cell h2{font-size:84px}
+.portrait .mh h3{font-size:32px}
+.portrait .mc{min-height:330px}
+/* conoce: mockup centered, benefits around */
+.meet .body{padding-top:84px}
+.mhead{text-align:center}
+.mhead h2{font-size:88px}
+.mhead .lead{margin:14px auto 0;font-size:32px}
+.mstage{flex:1;min-height:0;display:grid;grid-template-columns:1fr 980px 1fr;gap:44px;align-items:center;margin-top:36px}
+.meet .win{height:100%;max-height:640px}
+.ben{display:flex;flex-direction:column;gap:60px;font-size:29px;color:var(--t1);line-height:1.25}
+.ben div{display:flex;gap:16px;align-items:flex-start;position:relative}
+.ben.l div{flex-direction:row-reverse;text-align:right}
+.ben i{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:22px;border:1.5px solid #3a6b4c;color:#6ee7a0;background:rgba(110,231,160,.08)}
+.ben.l div::after,.ben.r div::after{content:"";position:absolute;top:18px;width:30px;height:1.5px;background:var(--line2)}
+.ben.l div::after{right:-38px}.ben.r div::after{left:-38px}
+.portrait .mhead{text-align:left}.portrait .mhead .lead{margin-left:0}
+.portrait .mstage{grid-template-columns:1fr;gap:40px;align-items:start}
+.portrait .ben{gap:30px;font-size:36px}
+.portrait .ben.l div{flex-direction:row;text-align:left}
+.portrait .ben div::after{display:none}
+/* QR slide */
+.qwrap{display:grid;grid-template-columns:1fr auto;gap:100px;align-items:center;flex:1;min-height:0}
+.qsteps{display:flex;flex-direction:column;gap:22px;margin-top:50px;font-size:34px;color:var(--t1)}
+.qsteps div{display:flex;gap:22px;align-items:center}
+.qsteps .k{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--acc);color:#111;font-weight:600;font-size:28px;flex:none}
+.qcard{background:#fff;border-radius:40px;padding:20px;box-shadow:0 0 0 2px rgba(255,208,133,.55),0 40px 120px rgba(0,0,0,.6)}
+.qcard img{display:block;width:660px;height:660px;image-rendering:pixelated}
+.portrait .qwrap{grid-template-columns:1fr;gap:60px;align-items:start}
+.portrait .qcard{justify-self:center}
+.portrait .qcard img{width:860px;height:860px}
+.ag .agenda.simple{margin-top:56px}
+.person2 p{font-size:29px}
+.ben div span,.ben div{text-wrap:balance}
+.sin-lock img{display:block;width:auto;flex:none}
+.portrait .mstage{flex:none;gap:30px;margin-top:60px}
+.portrait .mosaic .mc:last-child{grid-column:1/-1}
+.portrait .mosaic .mgrid{flex:none}
+.pgrid{margin-top:44px!important;margin-bottom:auto}
+.person2 .clients{gap:20px 34px}

@@ -6,7 +6,7 @@ Static, self-contained (no CDN). Serve:
     # open http://127.0.0.1:8817/index.html#1
 
 Keys: → ↓ Space PageDown next · ← ↑ Shift+Space PageUp prev · Home/End · F fullscreen · B blackout · G overview · N logs notes to console.
-Click right/left 30% of screen, or swipe on touch. Hash routing #1..#33.
+Click right/left 30% of screen, or swipe on touch. Hash routing #1..#34.
 Canvas 1920×1080 scaled to fit; portrait viewports (w/h < 0.8) switch to a 1080-wide reflow canvas.
 Speaker notes: <aside class="notes"> inside each slide (hidden).
 check.py = overflow check at 1920×1080, 1366×768, 1440×600, 390×844. shots.py = screenshots + contact sheets.
