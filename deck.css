@@ -551,3 +551,6 @@ b,strong{color:var(--t1);font-weight:500}
 .prest .concepts .ck{justify-content:space-between}
 .portrait .prest .concepts{grid-template-columns:1fr 1fr}
 .person2 .clients{align-items:stretch}
+.curve .dot{position:absolute;width:24px;height:24px;border-radius:50%;transform:translate(-50%,-50%)}.curve .dot.big{width:32px;height:32px}
+.person2 .cl-word{height:auto;display:flex;flex-direction:column;align-items:flex-start;color:#fff;opacity:.72;font-family:var(--sans);font-weight:600;font-size:30px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.person2 .cl-word small{font-size:13px;font-weight:500;letter-spacing:.2em;margin-bottom:6px}
