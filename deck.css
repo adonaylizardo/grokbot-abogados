@@ -541,3 +541,13 @@ b,strong{color:var(--t1);font-weight:500}
 .portrait .mosaic .mgrid{flex:none}
 .pgrid{margin-top:44px!important;margin-bottom:auto}
 .person2 .clients{gap:20px 34px}
+/* r2 polish (QA) */
+.person2 .top{align-items:flex-start}
+.person2 .top>div{padding-top:14px}
+.person2 .clients{display:flex;flex-direction:column;gap:22px;flex-wrap:nowrap}
+.person2 .crow{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.person2 .chips.ventures{margin-top:auto;padding-top:26px;border-top:1.5px solid var(--line)}
+.prest .concepts{grid-template-columns:1fr 1fr 1fr 1.6fr}
+.prest .concepts .ck{justify-content:space-between}
+.portrait .prest .concepts{grid-template-columns:1fr 1fr}
+.person2 .clients{align-items:stretch}
