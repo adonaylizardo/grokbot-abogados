@@ -595,3 +595,5 @@ b,strong{color:var(--t1);font-weight:500}
 .portrait .mx-grid .q{min-height:300px;font-size:46px}
 .portrait .depth .ax{font-size:25px}.portrait .depth .zn{font-size:29px}
 .depth .ax,.portrait .depth .ax{font-size:22px}.depth .zn,.portrait .depth .zn{font-size:24px}
+.mx-grid .q.ghost{background:transparent;border:1.5px dashed #464646;color:transparent;box-shadow:none}
+.mx-grid .q.ghost *{visibility:hidden}
